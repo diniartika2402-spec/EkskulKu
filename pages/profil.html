@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Profil Siswa</title>
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<!-- CSS -->
+<link rel="stylesheet"
+href="../assets/css/style.css">
+
+<link rel="stylesheet"
+href="../assets/css/dashboard.css">
+
+<link rel="stylesheet"
+href="../assets/css/profile.css">
+
+<!-- ICON -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+<section class="dashboard">
+
+<!-- =====================================================
+   SIDEBAR
+===================================================== -->
+<aside class="sidebar glass">
+
+    <!-- BRAND -->
+    <div class="brand">
+
+        <div class="brand-logo">
+            <i class="fa-solid fa-school"></i>
+        </div>
+
+        <div>
+            <h2>SMPN 1</h2>
+            <small>Smart School</small>
+        </div>
+
+    </div>
+
+    <!-- MENU -->
+    <p class="menu-title">
+        MENU SISWA
+    </p>
+
+    <ul class="menu">
+
+        <li onclick="location.href='dashboard.html'">
+
+            <i class="fa-solid fa-house"></i>
+            Dashboard
+
+        </li>
+
+        <li onclick="location.href='kuisioner.html'">
+
+            <i class="fa-solid fa-file-lines"></i>
+            Kuisioner
+
+        </li>
+
+        <li onclick="location.href='hasil.html'">
+
+            <i class="fa-solid fa-chart-pie"></i>
+            Hasil Minat
+
+        </li>
+
+        <li onclick="location.href='ekskul.html'">
+
+            <i class="fa-solid fa-medal"></i>
+            Ekstrakurikuler
+
+        </li>
+
+        <li class="active">
+
+            <i class="fa-solid fa-user"></i>
+            Profil
+
+        </li>
+
+        <li onclick="logout()">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Logout
+
+        </li>
+
+    </ul>
+
+</aside>
+
+<!-- =====================================================
+   MAIN
+===================================================== -->
+<main class="main">
+
+<!-- =====================================================
+   TOPBAR
+===================================================== -->
+<div class="topbar">
+
+    <div>
+
+        <h1>Profil Siswa</h1>
+
+        <p>
+            Informasi akun, hasil minat,
+            dan aktivitas siswa
+        </p>
+
+    </div>
+
+</div>
+
+<!-- =====================================================
+   PROFILE HERO
+===================================================== -->
+<div class="profile-hero glass">
+
+    <!-- LEFT -->
+    <div class="profile-left">
+
+        <!-- PHOTO -->
+        <div class="profile-image-wrapper">
+
+            <div class="profile-image">
+
+                <img
+                id="profilePreview"
+                src="https://cdn-icons-png.flaticon.com/512/6997/6997662.png">
+
+            </div>
+
+            <!-- INPUT -->
+            <input
+            type="file"
+            id="uploadPhoto"
+            accept="image/*"
+            hidden>
+
+            <!-- BUTTON -->
+            <button
+            class="edit-photo-btn"
+            onclick="document.getElementById('uploadPhoto').click()">
+
+                <i class="fa-solid fa-camera"></i>
+
+            </button>
+
+        </div>
+
+        <!-- INFO -->
+        <div class="profile-info">
+
+            <span class="profile-tag">
+                Student Profile
+            </span>
+
+            <h2 id="profileName">
+                Dini Artika
+            </h2>
+
+            <p class="profile-class">
+                Kelas VIII A
+            </p>
+
+            <!-- BADGES -->
+            <div class="profile-badges">
+
+                <span>
+                    🎨 Kreatif
+                </span>
+
+                <span>
+                    💻 Teknologi
+                </span>
+
+                <span>
+                    🏆 Aktif
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="profile-stat-grid">
+
+        <!-- CARD -->
+        <div class="profile-stat-card glass">
+
+            <div class="stat-icon">
+                <i class="fa-solid fa-chart-pie"></i>
+            </div>
+
+            <h3>Kreatif</h3>
+
+            <p>Minat Dominan</p>
+
+        </div>
+
+        <!-- CARD -->
+        <div class="profile-stat-card glass">
+
+            <div class="stat-icon">
+                <i class="fa-solid fa-medal"></i>
+            </div>
+
+            <h3>3 Ekskul</h3>
+
+            <p>Telah Dipilih</p>
+
+        </div>
+
+        <!-- CARD -->
+        <div class="profile-stat-card glass">
+
+            <div class="stat-icon">
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+
+            <h3>Aktif</h3>
+
+            <p>Status Siswa</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- =====================================================
+   PROFILE GRID
+===================================================== -->
+<div class="profile-grid">
+
+    <!-- =================================================
+       DATA DIRI
+    ================================================== -->
+    <div class="card glass profile-card">
+
+        <div class="section-title">
+
+            <h3>
+                <i class="fa-solid fa-user"></i>
+                Data Diri
+            </h3>
+
+        </div>
+
+        <div class="info-list">
+
+            <div class="info-item">
+
+                <span>Nama Lengkap</span>
+
+                <strong id="namaSiswa">
+                    Dini Artika
+                </strong>
+
+            </div>
+
+            <div class="info-item">
+
+                <span>Kelas</span>
+
+                <strong>
+                    VIII A
+                </strong>
+
+            </div>
+
+            <div class="info-item">
+
+                <span>Email</span>
+
+                <strong>
+                    dini@siswa.sch.id
+                </strong>
+
+            </div>
+
+            <div class="info-item">
+
+                <span>Status</span>
+
+                <strong class="active-text">
+                    Aktif
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- =================================================
+       MINAT
+    ================================================== -->
+    <div class="card glass profile-card">
+
+        <div class="section-title">
+
+            <h3>
+                <i class="fa-solid fa-brain"></i>
+                Minat Dominan
+            </h3>
+
+        </div>
+
+        <!-- ITEM -->
+        <div class="progress-item">
+
+            <div class="progress-top">
+
+                <p>Kreatif</p>
+
+                <span>92%</span>
+
+            </div>
+
+            <div class="progress">
+
+                <div style="width:92%"></div>
+
+            </div>
+
+        </div>
+
+        <!-- ITEM -->
+        <div class="progress-item">
+
+            <div class="progress-top">
+
+                <p>Teknologi</p>
+
+                <span>84%</span>
+
+            </div>
+
+            <div class="progress">
+
+                <div style="width:84%"></div>
+
+            </div>
+
+        </div>
+
+        <!-- ITEM -->
+        <div class="progress-item">
+
+            <div class="progress-top">
+
+                <p>Sosial</p>
+
+                <span>68%</span>
+
+            </div>
+
+            <div class="progress">
+
+                <div style="width:68%"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- =================================================
+       EKSKUL
+    ================================================== -->
+    <div class="card glass profile-card">
+
+        <div class="section-title">
+
+            <h3>
+                <i class="fa-solid fa-medal"></i>
+                Ekskul Dipilih
+            </h3>
+
+        </div>
+
+        <div
+            class="joined-ekskul"
+            id="joinedEkskulList">
+    </div>
+
+            <div class="joined-item">
+
+                <div class="joined-icon">
+                    🎨
+                </div>
+
+                <div>
+
+                    <h4>Seni Rupa</h4>
+
+                    <p>Kreatif</p>
+
+                </div>
+
+            </div>
+
+            <div class="joined-item">
+
+                <div class="joined-icon">
+                    🤖
+                </div>
+
+                <div>
+
+                    <h4>Robotik</h4>
+
+                    <p>Teknologi</p>
+
+                </div>
+
+            </div>
+
+            <div class="joined-item">
+
+                <div class="joined-icon">
+                    📸
+                </div>
+
+                <div>
+
+                    <h4>Fotografi</h4>
+
+                    <p>Kreatif</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- =================================================
+       AKTIVITAS
+    ================================================== -->
+    <div class="card glass profile-card">
+
+        <div class="section-title">
+
+            <h3>
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                Aktivitas Terbaru
+            </h3>
+
+        </div>
+
+        <div class="activity-list">
+
+            <!-- ITEM -->
+            <div class="activity-item">
+
+                <div class="activity-icon">
+                    🎯
+                </div>
+
+                <div class="activity-content">
+
+                    <h4>
+                        Menyelesaikan Kuisioner
+                    </h4>
+
+                    <p>
+                        Sistem berhasil menganalisis
+                        minat siswa
+                    </p>
+
+                    <small>
+                        Hari ini
+                    </small>
+
+                </div>
+
+            </div>
+
+            <!-- ITEM -->
+            <div class="activity-item">
+
+                <div class="activity-icon">
+                    🏀
+                </div>
+
+                <div class="activity-content">
+
+                    <h4>
+                        Mendaftar Ekskul Basket
+                    </h4>
+
+                    <p>
+                        Pengajuan berhasil dikirim
+                    </p>
+
+                    <small>
+                        2 Hari lalu
+                    </small>
+
+                </div>
+
+            </div>
+
+            <!-- ITEM -->
+            <div class="activity-item">
+
+                <div class="activity-icon">
+                    📚
+                </div>
+
+                <div class="activity-content">
+
+                    <h4>
+                        Update Profil
+                    </h4>
+
+                    <p>
+                        Mengubah foto profil siswa
+                    </p>
+
+                    <small>
+                        Minggu lalu
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</main>
+
+</section>
+
+<!-- JS -->
+<script src="../assets/js/script.js"></script>
+
+<script src="../assets/js/profile.js"></script>
+
+
+
+<script>
+
+checkLogin();
+loadUser();
+
+</script>
+
+</body>
+</html>
